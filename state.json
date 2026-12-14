@@ -1,0 +1,19 @@
+{
+  "account": "respawnfit.co",
+  "instagram_account_id": "17841471835971204",
+  "slots": ["13:00", "16:00", "19:00", "22:00"],
+  "series_order": ["bread", "ghoul", "power", "dish"],
+  "rotation_rule": "round r (1-based): slot j (0-based) gets series_order[(j - (r - 1)) mod 4]",
+  "last_part_made": 1,
+  "final_part": 5,
+  "round_dates": {"1": "2026-12-14", "2": "2026-12-15", "3": "2026-12-16", "4": "2026-12-17", "5": "2026-12-18"},
+  "posted": [
+    {"date": "2026-12-14", "part": 1, "series": "bread", "time": "15:51", "media_id": "17868535359693989", "note": "round 1 times were shifted (late start): 15:51, 18:00, 20:00, 22:00"}
+  ],
+  "episodes": {
+    "bread": ["p1: مهمة جيب خبز — sent for bread, neighbour side-talk, 47-person queue, MISSION FAILED"],
+    "ghoul": ["p1: الغولة — بير الحارة (the well, ghoul seen only in flashes)"],
+    "power": ["p1: الكهربا قطعت وإنت ما حفظت (boss at 1%, power cut, NEW GAME next day)"],
+    "dish": ["p1: أبو العبد بيصلّح الدش (character select, slipper ability, pigeon)"]
+  }
+}

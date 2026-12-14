@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: 'Lalezar'; src: url('fonts/Lalezar-Regular.ttf'); }
+@font-face { font-family: 'Cairo'; src: url('fonts/Cairo.ttf'); font-weight: 200 1000; }
+@font-face { font-family: 'PS2P'; src: url('fonts/PressStart2P-Regular.ttf'); }
+html, body { margin: 0; background: #000; overflow: hidden; }
+#stage, #hud { position: absolute; left: 0; top: 0; width: 100vw; height: 100vh; }
+#hud { pointer-events: none; font-family: 'Lalezar', sans-serif; color: #fff; }
+#hud > div { transform-origin: center center; }
+.rtl { direction: rtl; }
+.panel { background: linear-gradient(180deg, rgba(28,36,70,.93), rgba(10,14,34,.93)); border: 5px solid #cdb46c;
+  border-radius: 14px; box-shadow: 0 0 0 4px rgba(0,0,0,.55), 0 14px 30px rgba(0,0,0,.5); }
+.dlg { left: 60px; width: 960px; top: 1020px; box-sizing: border-box; padding: 34px 44px 30px; font-size: 66px; line-height: 1.25; text-shadow: 3px 3px 0 #000; }
+.dlg .name { position: absolute; top: -46px; right: 40px; background: #cdb46c; color: #1a1406; font-size: 44px; padding: 2px 26px 0;
+  border-radius: 8px; text-shadow: none; box-shadow: 0 0 0 4px rgba(0,0,0,.5); }
+.dlg .tri { position: absolute; left: 40px; bottom: 18px; width: 0; height: 0; border-left: 18px solid transparent; border-right: 18px solid transparent; border-top: 22px solid #cdb46c; }
+.mission { left: 70px; width: 940px; top: 210px; box-sizing: border-box; padding: 26px 40px 30px; text-align: center; }
+.mission .hd { font-size: 44px; color: #f5d777; letter-spacing: 1px; }
+.mission .bd { font-size: 74px; line-height: 1.2; text-shadow: 4px 4px 0 #000; }
+.goal { right: 50px; top: 120px; padding: 16px 28px; font-size: 40px; text-align: right; line-height: 1.35; }
+.goal .hd { color: #f5d777; font-size: 34px; }
+.bar { left: 50px; top: 120px; width: 420px; padding: 14px 20px; font-size: 38px; }
+.bar .track { height: 30px; background: #2a0b0b; border: 3px solid #000; margin-top: 6px; position: relative; }
+.bar .fill { position: absolute; right: 0; top: 0; bottom: 0; background: linear-gradient(#ff6a5a, #b51e1e); }
+.big { left: 0; width: 1080px; text-align: center; text-shadow: 6px 6px 0 #000, 0 0 30px rgba(0,0,0,.6); }
+.ps2p { font-family: 'PS2P', monospace; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="hud" class="rtl"></div>
+<script type="module">
+import * as E from './engine.js';
+const q = new URLSearchParams(location.search);
+const film = q.get('film') || 'bread';
+await Promise.all([document.fonts.load('64px Lalezar', 'ا'), document.fonts.load('700 40px Cairo', 'ا'), document.fonts.load('20px PS2P', 'A')]);
+E.initRenderer(); E.hudInit();
+const F = await import(`./films/${film}.js`);
+const f = F.build(E);
+window.DUR = f.DUR; window.EV = f.EV;
+window.render = t => { E.hudFrame(); f.render(t); };
+window.TEXTS = t => { window.render(t); return E.hudTexts(); };
+window.READY = true;
+</script>
+</body>
+</html>
