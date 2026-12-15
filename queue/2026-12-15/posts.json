@@ -1,0 +1,42 @@
+[
+ {
+  "slot": 1,
+  "time": "13:00",
+  "series": "dish",
+  "part": 2,
+  "file": "slot1.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-15/slot1.mp4",
+  "caption": "أبو العبد بيشوي 🔥 الفحم ما ولّع… فقرر يستعمل «القدرة الخاصة». مين عندكم بالعيلة بيفكّر حاله شيف عالمنقل؟ #أبو_العبد #شوي #respawnfit",
+  "hold": false
+ },
+ {
+  "slot": 2,
+  "time": "16:00",
+  "series": "bread",
+  "part": 2,
+  "file": "slot2.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-15/slot2.mp4",
+  "caption": "مهمة: رجّع صحن الجيران 🍽️ والصحن عمره ما برجع فاضي… قدّيش أطول مرة ضل صحن عندكم رايح جاي؟ #لو_حياتك_لعبة #جيران #ps2",
+  "hold": false
+ },
+ {
+  "slot": 3,
+  "time": "19:00",
+  "series": "ghoul",
+  "part": 2,
+  "file": "slot3.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-15/slot3.mp4",
+  "caption": "الفصل التاني: أبو رجل مسلوخة 👣 ستي كانت تقول لا تلتفت… إنت كنت بتلتفت؟ واحكولي شو الأسطورة الجاي؟ #أساطير_عربية #رعب #ps2",
+  "hold": false
+ },
+ {
+  "slot": 4,
+  "time": "22:00",
+  "series": "power",
+  "part": 2,
+  "file": "slot4.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-15/slot4.mp4",
+  "caption": "الميموري كارد مليانة 💾 حفظتك ولا حفظة أخوك الكبير؟ مين فيكم مسح حفظة حدا وما اعترف لليوم؟ #طفولة_الألفينات #بلايستيشن #ps2",
+  "hold": false
+ }
+]
