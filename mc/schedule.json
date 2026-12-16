@@ -1,19 +1,70 @@
 {
   "what": "Minecraft series (YouTube «آدم بعد نص الليل») reposted to Instagram respawnfit.co, 2 parts a day, in order",
   "account_instagram_id": "17841471835971204",
-  "times": ["12:00", "21:00"],
+  "times": [
+    "12:00",
+    "21:00"
+  ],
   "timezone": "Asia/Jerusalem",
   "start_date": "2026-12-16",
   "rule": "Each run posts the lowest-numbered part with status 'ready' whose file exists. Parts with status 'waiting_file' are not skipped over: if the next part has no file yet, post nothing and tell Adam. hold:true = skip that part.",
   "parts": [
-    {"part": 1, "file": "mc/p1.mp4", "status": "waiting_file", "hold": false, "caption": "ماينكرافت بارت 1: كريبر عند الشباك بأول ليلة 😱 القصة كاملة على يوتيوب «آدم بعد نص الليل» #ماينكرافت #minecraft #قصة_ماينكرافت"},
-    {"part": 2, "file": "mc/p2.mp4", "status": "waiting_file", "hold": false, "caption": "ماينكرافت بارت 2: هربوا من الكهف أخيرًا… بس لوين؟ 🕳️ #ماينكرافت #minecraft #قصة_ماينكرافت"},
-    {"part": 3, "file": "mc/p3.mp4", "status": "waiting_file", "hold": false, "caption": "ماينكرافت بارت 3: لا تطلّع بعينيه 👁️ #ماينكرافت #minecraft #قصة_ماينكرافت"},
-    {"part": 4, "file": "mc/p4.mp4", "status": "waiting_file", "hold": false, "caption": "ماينكرافت بارت 4: شو مخبّية أليكس؟ 🤔 #ماينكرافت #minecraft #قصة_ماينكرافت"},
-    {"part": 5, "file": "mc/p5.mp4", "status": "waiting_file", "hold": false, "caption": "ماينكرافت بارت 5: أسطورة العيون البيضاء ⚪👁️ #ماينكرافت #minecraft #أساطير"},
-    {"part": 6, "file": "mc/p6.mp4", "status": "waiting_file", "hold": false, "caption": "ماينكرافت بارت 6: النفق 🔦 #ماينكرافت #minecraft #قصة_ماينكرافت"},
-    {"part": 7, "file": "mc/p7.mp4", "status": "waiting_file", "hold": false, "caption": "ماينكرافت بارت 7: شو ورا الباب؟ 🚪 #ماينكرافت #minecraft #قصة_ماينكرافت"},
-    {"part": 8, "file": "mc/p8.mp4", "status": "ready", "hold": false, "caption": "ماينكرافت بارت 8: صديق ورا الباب؟ 🤍 نور صار واحد منّا… بس شو سرّ البوابة؟ #ماينكرافت #minecraft #قصة_ماينكرافت"}
+    {
+      "part": 1,
+      "file": "mc/p1.mp4",
+      "status": "ready",
+      "hold": false,
+      "caption": "ماينكرافت بارت 1: كريبر عند الشباك بأول ليلة 😱 القصة كاملة على يوتيوب «آدم بعد نص الليل» #ماينكرافت #minecraft #قصة_ماينكرافت"
+    },
+    {
+      "part": 2,
+      "file": "mc/p2.mp4",
+      "status": "ready",
+      "hold": false,
+      "caption": "ماينكرافت بارت 2: هربوا من الكهف أخيرًا… بس لوين؟ 🕳️ #ماينكرافت #minecraft #قصة_ماينكرافت"
+    },
+    {
+      "part": 3,
+      "file": "mc/p3.mp4",
+      "status": "ready",
+      "hold": false,
+      "caption": "ماينكرافت بارت 3: لا تطلّع بعينيه 👁️ #ماينكرافت #minecraft #قصة_ماينكرافت"
+    },
+    {
+      "part": 4,
+      "file": "mc/p4.mp4",
+      "status": "ready",
+      "hold": false,
+      "caption": "ماينكرافت بارت 4: شو مخبّية أليكس؟ 🤔 #ماينكرافت #minecraft #قصة_ماينكرافت"
+    },
+    {
+      "part": 5,
+      "file": "mc/p5.mp4",
+      "status": "ready",
+      "hold": false,
+      "caption": "ماينكرافت بارت 5: أسطورة العيون البيضاء ⚪👁️ #ماينكرافت #minecraft #أساطير"
+    },
+    {
+      "part": 6,
+      "file": "mc/p6.mp4",
+      "status": "ready",
+      "hold": false,
+      "caption": "ماينكرافت بارت 6: النفق 🔦 #ماينكرافت #minecraft #قصة_ماينكرافت"
+    },
+    {
+      "part": 7,
+      "file": "mc/p7.mp4",
+      "status": "ready",
+      "hold": false,
+      "caption": "ماينكرافت بارت 7: شو ورا الباب؟ 🚪 #ماينكرافت #minecraft #قصة_ماينكرافت"
+    },
+    {
+      "part": 8,
+      "file": "mc/p8.mp4",
+      "status": "ready",
+      "hold": false,
+      "caption": "ماينكرافت بارت 8: صديق ورا الباب؟ 🤍 نور صار واحد منّا… بس شو سرّ البوابة؟ #ماينكرافت #minecraft #قصة_ماينكرافت"
+    }
   ],
   "posted": []
 }
