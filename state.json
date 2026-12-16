@@ -1,19 +1,58 @@
 {
   "account": "respawnfit.co",
   "instagram_account_id": "17841471835971204",
-  "slots": ["13:00", "16:00", "19:00", "22:00"],
-  "series_order": ["bread", "ghoul", "power", "dish"],
+  "slots": [
+    "13:00",
+    "16:00",
+    "19:00",
+    "22:00"
+  ],
+  "series_order": [
+    "bread",
+    "ghoul",
+    "power",
+    "dish"
+  ],
   "rotation_rule": "round r (1-based): slot j (0-based) gets series_order[(j - (r - 1)) mod 4]",
-  "last_part_made": 2,
+  "last_part_made": 3,
   "final_part": 5,
-  "round_dates": {"1": "2026-12-14", "2": "2026-12-15", "3": "2026-12-16", "4": "2026-12-17", "5": "2026-12-18"},
+  "round_dates": {
+    "1": "2026-12-14",
+    "2": "2026-12-15",
+    "3": "2026-12-16",
+    "4": "2026-12-17",
+    "5": "2026-12-18"
+  },
   "posted": [
-    {"date": "2026-12-14", "part": 1, "series": "bread", "time": "15:51", "media_id": "17868535359693989", "note": "round 1 times were shifted (late start): 15:51, 18:00, 20:00, 22:00"}
+    {
+      "date": "2026-12-14",
+      "part": 1,
+      "series": "bread",
+      "time": "15:51",
+      "media_id": "17868535359693989",
+      "note": "round 1 times were shifted (late start): 15:51, 18:00, 20:00, 22:00"
+    }
   ],
   "episodes": {
-    "bread": ["p1: مهمة جيب خبز — sent for bread, neighbour side-talk, 47-person queue, MISSION FAILED", "p2: مهمة رجّع صحن الجيران — plate never returns empty, mom/Um Mohammad loop, round 47, ERROR: LOOP"],
-    "ghoul": ["p1: الغولة — بير الحارة (the well, ghoul seen only in flashes)", "p2: أبو رجل مسلوخة — dragging footsteps in the alley, glimpse in torch flicker, run to the door, the sound is inside the house, «لا تفتح»"],
-    "power": ["p1: الكهربا قطعت وإنت ما حفظت (boss at 1%, power cut, NEW GAME next day)", "p2: الميموري كارد مليانة (2004, delete big brother's 120h save, «الكهربا قطعت!»)"],
-    "dish": ["p1: أبو العبد بيصلّح الدش (character select, slipper ability, pigeon)", "p2: أبو العبد بيشوي (charcoal won't light, extra kerosene, fireball, soot face, لحمة مدخّنة 100%)"]
+    "bread": [
+      "p1: مهمة جيب خبز — sent for bread, neighbour side-talk, 47-person queue, MISSION FAILED",
+      "p2: مهمة رجّع صحن الجيران — plate never returns empty, mom/Um Mohammad loop, round 47, ERROR: LOOP",
+      "p3: مهمة ادرس للامتحان — 47 messages, mom's tea, sleep attack, tea +100, 300/300 pages, exam postponed, ACHIEVEMENT سهرت عالفاضي"
+    ],
+    "ghoul": [
+      "p1: الغولة — بير الحارة (the well, ghoul seen only in flashes)",
+      "p2: أبو رجل مسلوخة — dragging footsteps in the alley, glimpse in torch flicker, run to the door, the sound is inside the house, «لا تفتح»",
+      "p3: النداهة — olive grove at night, grandma's voice calling, white figure glimpsed in torch flicker, mom calls: grandma asleep for 2h, «ليش ما ردّيت؟» behind him, «لا تردّ»"
+    ],
+    "power": [
+      "p1: الكهربا قطعت وإنت ما حفظت (boss at 1%, power cut, NEW GAME next day)",
+      "p2: الميموري كارد مليانة (2004, delete big brother's 120h save, «الكهربا قطعت!»)",
+      "p3: محل البلايستيشن (2006, شيكل = نص ساعة, penalty in the final, owner switches it off: «خلص وقتك», «معك شيكل كمان؟»)"
+    ],
+    "dish": [
+      "p1: أبو العبد بيصلّح الدش (character select, slipper ability, pigeon)",
+      "p2: أبو العبد بيشوي (charcoal won't light, extra kerosene, fireball, soot face, لحمة مدخّنة 100%)",
+      "p3: أبو العبد والأكياس (14 bags in one trip up 12 stairs, stamina 1%, egg bag falls, «وين كيس البيض؟», عجّة عالدرج 100%)"
+    ]
   }
 }

@@ -1,0 +1,42 @@
+[
+ {
+  "slot": 1,
+  "time": "13:00",
+  "series": "power",
+  "part": 3,
+  "file": "slot1.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-16/slot1.mp4",
+  "caption": "محل البلايستيشن 🎮 شيكل = نص ساعة… وصاحب المحل دايمًا بطفّيها عالبلنتي. شو كانت أكتر لعبة بتلعبوها بالمحل؟ #طفولة_الألفينات #بلايستيشن #ps2",
+  "hold": false
+ },
+ {
+  "slot": 2,
+  "time": "16:00",
+  "series": "dish",
+  "part": 3,
+  "file": "slot2.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-16/slot2.mp4",
+  "caption": "أبو العبد ما بيعمل مشوارين 🛍️ 14 كيس بطلعة وحدة… بس وين البيض؟ مين عندكم بالبيت بيرفض يطلع مرتين؟ #أبو_العبد #عيلة #respawnfit",
+  "hold": false
+ },
+ {
+  "slot": 3,
+  "time": "19:00",
+  "series": "bread",
+  "part": 3,
+  "file": "slot3.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-16/slot3.mp4",
+  "caption": "مهمة: ادرس للامتحان 📚 سهرت للصبح… والامتحان تأجّل. مين صارت معه هاي؟ #لو_حياتك_لعبة #امتحانات #ps2",
+  "hold": false
+ },
+ {
+  "slot": 4,
+  "time": "22:00",
+  "series": "ghoul",
+  "part": 3,
+  "file": "slot4.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-16/slot4.mp4",
+  "caption": "الفصل التالت: النداهة 🌙 إذا حدا نادى عليك بالليل بصوت حدا بتعرفه… بتردّ؟ واحكولنا شو الأسطورة الجاي؟ #أساطير_عربية #رعب #ps2",
+  "hold": false
+ }
+]
