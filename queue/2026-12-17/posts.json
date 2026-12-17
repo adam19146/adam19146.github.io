@@ -1,0 +1,42 @@
+[
+ {
+  "slot": 1,
+  "time": "13:00",
+  "series": "ghoul",
+  "part": 4,
+  "file": "slot1.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-17/slot1.mp4",
+  "caption": "الفصل الرابع: الدار المسكونة 🏚️ قال بس جيب إشي صغير من جوّا… والباب سكّر لحاله. في عندكم بالبلد دار ما حدا بيقرّب عليها؟ #أساطير_عربية #رعب #ps2",
+  "hold": false
+ },
+ {
+  "slot": 2,
+  "time": "16:00",
+  "series": "power",
+  "part": 4,
+  "file": "slot2.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-17/slot2.mp4",
+  "caption": "التلفون الأرضي ☎️ بتتصل على صاحبك… وأبوه هو اللي بيرد: «مين معي؟» مين كان يسكّر الخط من الخوف؟ #طفولة_الألفينات #ذكريات #ps2",
+  "hold": false
+ },
+ {
+  "slot": 3,
+  "time": "19:00",
+  "series": "dish",
+  "part": 4,
+  "file": "slot3.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-17/slot3.mp4",
+  "caption": "أبو العبد والصوبة 🔥 «الغاز مش ببلاش»… لحد ما برد هو. مين حارس الصوبة عندكم بالبيت؟ #أبو_العبد #شتا #respawnfit",
+  "hold": false
+ },
+ {
+  "slot": 4,
+  "time": "22:00",
+  "series": "bread",
+  "part": 4,
+  "file": "slot4.mp4",
+  "url": "https://adam19146.github.io/queue/2026-12-17/slot4.mp4",
+  "caption": "مهمة: صوّر صورة العيلة 📸 24 محاولة… والصورة طلعت بدونك. مين المصوّر الرسمي بعيلتكم؟ #لو_حياتك_لعبة #عيلة #ps2",
+  "hold": false
+ }
+]

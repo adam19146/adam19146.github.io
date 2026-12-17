@@ -14,7 +14,7 @@
     "dish"
   ],
   "rotation_rule": "round r (1-based): slot j (0-based) gets series_order[(j - (r - 1)) mod 4]",
-  "last_part_made": 3,
+  "last_part_made": 4,
   "final_part": 5,
   "round_dates": {
     "1": "2026-12-14",
@@ -37,22 +37,26 @@
     "bread": [
       "p1: مهمة جيب خبز — sent for bread, neighbour side-talk, 47-person queue, MISSION FAILED",
       "p2: مهمة رجّع صحن الجيران — plate never returns empty, mom/Um Mohammad loop, round 47, ERROR: LOOP",
-      "p3: مهمة ادرس للامتحان — 47 messages, mom's tea, sleep attack, tea +100, 300/300 pages, exam postponed, ACHIEVEMENT سهرت عالفاضي"
+      "p3: مهمة ادرس للامتحان — 47 messages, mom's tea, sleep attack, tea +100, 300/300 pages, exam postponed, ACHIEVEMENT سهرت عالفاضي",
+      "p4: مهمة صوّر صورة العيلة — uncle blinks, grandma fixes her scarf, little one runs off, mom «صوّر بالعرض», attempt 24 perfect, «وين إنت فيها؟», ACHIEVEMENT المصوّر الرسمي: 0 صور إلك"
     ],
     "ghoul": [
       "p1: الغولة — بير الحارة (the well, ghoul seen only in flashes)",
       "p2: أبو رجل مسلوخة — dragging footsteps in the alley, glimpse in torch flicker, run to the door, the sound is inside the house, «لا تفتح»",
-      "p3: النداهة — olive grove at night, grandma's voice calling, white figure glimpsed in torch flicker, mom calls: grandma asleep for 2h, «ليش ما ردّيت؟» behind him, «لا تردّ»"
+      "p3: النداهة — olive grove at night, grandma's voice calling, white figure glimpsed in torch flicker, mom calls: grandma asleep for 2h, «ليش ما ردّيت؟» behind him, «لا تردّ»",
+      "p4: الدار المسكونة — friends dare him «فوت وجيب إشي», rocking chair rocks alone, figure glimpsed in it, takes an old photo (1984), door slams, «رجّع الصورة مكانها», figure behind him, «ما تاخد إشي من الدار»"
     ],
     "power": [
       "p1: الكهربا قطعت وإنت ما حفظت (boss at 1%, power cut, NEW GAME next day)",
       "p2: الميموري كارد مليانة (2004, delete big brother's 120h save, «الكهربا قطعت!»)",
-      "p3: محل البلايستيشن (2006, شيكل = نص ساعة, penalty in the final, owner switches it off: «خلص وقتك», «معك شيكل كمان؟»)"
+      "p3: محل البلايستيشن (2006, شيكل = نص ساعة, penalty in the final, owner switches it off: «خلص وقتك», «معك شيكل كمان؟»)",
+      "p4: التلفون الأرضي (2005, dials friend, BOSS: his dad answers «مين معي؟», «إنت ابن مين؟», hangs up in panic, «بحكيله بكرا بالمدرسة»)"
     ],
     "dish": [
       "p1: أبو العبد بيصلّح الدش (character select, slipper ability, pigeon)",
       "p2: أبو العبد بيشوي (charcoal won't light, extra kerosene, fireball, soot face, لحمة مدخّنة 100%)",
-      "p3: أبو العبد والأكياس (14 bags in one trip up 12 stairs, stamina 1%, egg bag falls, «وين كيس البيض؟», عجّة عالدرج 100%)"
+      "p3: أبو العبد والأكياس (14 bags in one trip up 12 stairs, stamina 1%, egg bag falls, «وين كيس البيض؟», عجّة عالدرج 100%)",
+      "p4: أبو العبد والصوبة (refuses to light the heater «الغاز مش ببلاش», 12°→5°, «بس خمس دقايق», hugs the soba alone, «سكّروا الباب طالع الدفا», حارس الصوبة 100%)"
     ]
   }
 }
